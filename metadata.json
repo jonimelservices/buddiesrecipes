@@ -1,0 +1,5 @@
+{
+  "name": "Recipe Manager Pro",
+  "description": "A professional recipe management application for chefs and kitchen managers. Features ingredient costing, recipe scaling, and robust cloud synchronization using Google Drive.",
+  "requestFramePermissions": []
+}
